@@ -1,0 +1,30 @@
+/* Map size */
+#map {
+  height: 500px;
+  width: 100%;
+}
+
+/* Optional: smooth popup text */
+.leaflet-popup-content-wrapper {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 16px;
+}
+
+
+@keyframes scrollLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes scrollRight {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-scroll-left {
+  animation: scrollLeft 12s linear infinite;
+}
+
+.animate-scroll-right {
+  animation: scrollRight 12s linear infinite;
+}
